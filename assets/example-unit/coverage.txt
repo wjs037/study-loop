@@ -1,0 +1,5 @@
+# <past-exam question key>   <page id that teaches it, or SKIP with a reason>
+2025_2#17  EX01
+2023_2#04  EX01
+2019_2#22  EX01
+2022_2#31  SKIP  tests the pentose phosphate pathway, which belongs to the NADPH unit
